@@ -1,0 +1,96 @@
+{
+  "projectType": "saas",
+  "projectName": "Product Pulse",
+  "projectDescription": "A configurable community feedback aggregator that scrapes Reddit and YouTube, classifies posts via LLM, detects trending topics, and presents a pulse dashboard for product teams.",
+  "theme": "palm",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/dashboard",
+              "features/feedback-aggregation",
+              "features/trend-detection",
+              "features/product-configuration"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/setup-product",
+              "guides/configure-sources",
+              "guides/viewing-feedback",
+              "guides/analyzing-trends"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker-compose",
+              "deployment/modal",
+              "deployment/environment-variables"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/products",
+              "api/feedback",
+              "api/trends",
+              "api/scout"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-source feedback aggregation from Reddit and YouTube",
+    "AI-powered feedback classification using Gemini 2.0 Flash",
+    "Automated trend detection and analysis",
+    "Real-time dashboard with sentiment tracking",
+    "Configurable product keywords and sources",
+    "Scheduled and manual scout runs for data collection"
+  ],
+  "publicApiSurface": [
+    "GET /products - List all active products",
+    "POST /products - Create a new product",
+    "GET /products/{product_id} - Get product details",
+    "PUT /products/{product_id} - Update product configuration",
+    "DELETE /products/{product_id} - Soft-delete a product",
+    "GET /products/{product_id}/summary - Get product pulse overview",
+    "GET /products/{product_id}/feedback - List classified feedback (paginated)",
+    "GET /feedback/{feedback_id} - Get feedback item details",
+    "GET /products/{product_id}/trends - Get trending topics",
+    "POST /products/{product_id}/scout - Trigger manual scout run",
+    "GET /products/{product_id}/scout-runs - List scout run history",
+    "GET /scout-runs/{run_id} - Get scout run details",
+    "GET /health - Health check endpoint"
+  ]
+}
